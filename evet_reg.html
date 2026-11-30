@@ -17,7 +17,7 @@
         </div>
         </div>
          <div class="navigation">
-            <a>Home</a>
+            <a href="#">Home</a>
             <a>Event</a>
             <a>About</a>
             <a>Contact</a>
@@ -52,34 +52,40 @@
             <h3 class="inputcontent">Full Name</h3>
             <div class="allinput"> 
             <span><i class="fa-solid fa-user"></i></span>
-            <input type="text"  placeholder="Enter your full name">
+            <input id="name" type="text"  placeholder="Enter your full name">
             </div>
 
             <h3 class="inputcontent">Email Address</Address></h3>
             <div class="allinput"> 
             <span><i class="fa-solid fa-envelope"></i></span>
-            <input type="text"  placeholder="Enter your email address">
+            <input id="email" type="text"  placeholder="Enter your email address">
             </div>
 
             <h3 class="inputcontent">Roll Number</h3>
             <div class="allinput"> 
             <span><i class="fa-solid fa-graduation-cap"></i></span>
-            <input type="text"  placeholder="Enter your roll number">
+            <input id="roll" type="text"  placeholder="Enter your roll number">
             </div>
 
             <h3 class="inputcontent">Department</h3>
             <div class="allinput"> 
             <span><i class="fa-solid fa-building-columns"></i></span>
-            <input type="text"  placeholder="select your department">
+            <select id="department" class="department">
+            <option>Select your department</option>
+            <option>Human Resources (HR)</option>
+            <option>Marketing & Sales</option>
+            <option>Finance & Accounting</option>
+            <option>Marketing & Sales</option>
+            </select>
             </div>
 
             <h3 class="inputcontent">Phone Number</h3>
             <div class="allinput"> 
             <span><i class="fa-solid fa-phone"></i></span>
-            <input type="tel"  placeholder="Enter your phone number">
+            <input id="phone" type="tel"  placeholder="Enter your phone number">
             </div>
 
-            <button class="registerbtn"> <span><i class="fa-solid fa-paper-plane"></i></span>Register Now</button>
+            <button type="button" onclick="btn()" class="registerbtn"> <span><i class="fa-solid fa-paper-plane"></i></span>Register Now</button>
             </div>
             </div>
             <footer class="footer">
@@ -90,6 +96,7 @@
             <p>Discover.Practice.Celibrate</p>
         </div>
         </div>
+        <div class="withline">
         <div class="line"></div>
         <div class="QuickLinks">
             <h4>QuickLinks</h4>
@@ -98,6 +105,8 @@
             <a href="">About</a>
             <a href="">Contact</a>
         </div>
+        </div>
+        <div class="withline">
         <div class="line"></div>
         <div class="help">
             <h4>Help</h4>
@@ -106,22 +115,32 @@
             <a href="">Contact Us</a>
             <a href="">Status</a>
         </div>
+        </div>
+        <div class="withline">
         <div class="line"></div>
         <div class="followus">
             <h4>Follow Us</h4>
+            <div class="icons">
             <span><i class="fa-brands fa-youtube"></i></span>
             <span><i class="fa-brands fa-instagram"></i></span>
             <span><i class="fa-brands fa-x-twitter"></i></span>
+            </div>
         </div>
+        </div>
+        <div class="withline">
         <div class="line"></div>
         <div class="love">
+            <div>
             <h3>TOGETHER</h3>
             <h3>WE GROW</h3>
+            </div>
             <span><i class="fa-regular fa-heart"></i></span>
         </div>
+        </div>
         </footer>
+        <h3 id="display"></h3>
 
-            
+            <script src="./event.js"></script>
 </body>
 </html>
 
