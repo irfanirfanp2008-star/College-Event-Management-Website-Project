@@ -1,0 +1,204 @@
+body{
+    margin: 0%;
+    background-color:#F5EBDD;
+    
+}
+
+.navbar{
+    padding: 0px 30px;
+    display: flex;
+    height: 65px;
+    border-bottom: 1px solid #D9B88F;
+    justify-content: space-between;
+    align-content: center;
+    align-items: center; 
+    background-color:#1D1B1A ;
+}
+.logoall{
+    display: flex;
+    gap: 5px;
+}
+.logo{
+    font-size: 35px;
+    color:#D9B88F ;
+}
+.logoname{
+    margin: 0%;
+    color: white;
+}
+.logoname h3{
+    margin: 0%;
+}
+.logoname p{
+    margin: 0%;
+}
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.navigation a{
+    color: white;
+    cursor: pointer;
+}
+.srchandlog{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.search{
+    font-size: 12px;
+    padding: 4px;
+    color: white;
+    border-radius: 100px;
+    border:1px solid #D9B88F;
+    cursor: pointer;
+    
+}
+.loginbtn{
+    color:#1D1B1A;
+    background-color: #D9B88F;
+    padding: 3px 10px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+.photo{
+    width: 100%;
+    height: 200px;
+    
+}
+.herosection{
+    position: relative;
+}
+.imgtext{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    left: 30px;
+    color: white;
+    top: 50px;
+    
+}
+.imgtext h1{
+    font-size: 50px;
+    margin: 0px;
+    
+
+}
+.imgtext p{
+    margin: 0%;
+    margin-top: 5px;
+}
+.boxes{
+    
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    
+
+
+
+}
+.boxes input{
+    width: 550px;
+    border: none;
+}
+.inpbox{
+    background-color: white;
+    border-radius: 50px;
+    width: 600px;
+    padding: 10px;
+
+}
+.categ{
+    border-radius: 50px;
+    padding: 5px 30px;
+    margin-left: 15px;
+
+}
+.date{
+    border-radius: 50px;
+    padding: 5px 30px;
+     margin-left: 15px;
+
+}
+.searchbox{
+    border-radius: 50px;
+    padding: 5px 60px;
+    margin-left: 15px;
+    background-color:#D9B88F ;
+}
+.bkpic{
+    border-radius: 20px;
+    width: 300px;
+    height: 450px;
+    margin-top: 20px;
+    margin-left: 20px;
+    
+    
+}
+.listmn{
+    position: relative;
+    display: flex;
+}
+.bktext{
+    top: 20px;
+    position: absolute;
+    left: 80px;
+}
+.bktext p{
+    font-size: 35px;
+    margin: 0%;
+    margin-top: 30px;
+    text-align: center;
+   
+}
+.bktext h3{
+    font-size: 50px;
+    margin: 0%;
+    text-align: center;
+    color: white;
+}
+.card{
+    border: 1px solid black;
+    border-radius: 10px;
+    height: 250px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.card-img-top{
+    width: 300px;
+    height: 150px;
+    border-radius: 8px 8px 0px 0px;
+   
+}
+.card-title{
+    margin: 0%;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.time{
+    display: flex;
+    margin-top: 10px;
+    gap: 5px;
+   margin-left: 10px;
+}
+.time p{
+    margin: 0%;
+}
+.location{
+    display: flex;
+    gap: 5px;
+    margin-top: 10px;
+
+}
+.location p{
+    margin: 0%;
+
+}
+.icons{
+    display: flex;
+    gap: 10px;
+}
