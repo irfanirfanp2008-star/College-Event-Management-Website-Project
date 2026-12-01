@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/listing.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="logoall">
+        <span class="logo"><i class="fa-solid fa-graduation-cap"></i></span>
+        <div class="logoname">
+          <h3>Campus Vibe</h3>
+          <p>Discover.Practice.Celibrate</p>
+        </div>
+      </div>
+      <div class="navigation">
+        <a>Home</a>
+        <a>Event</a>
+        <a>About</a>
+        <a>Contact</a>
+      </div>
+      <div class="srchandlog">
+        <span class="search"><i class="fa-solid fa-magnifying-glass"></i></span>
+        <span class="loginbtn">Login/Register</span>
+      </div>
+    </div>
+    <div class="herosection">
+      <div class="mainimg">
+        <img class="photo" src="./school.jpeg" alt="" />
+      </div>
+      <div class="imgtext">
+        <h1>All Events</h1>
+        <p>Explore and Find the Perfect event for you!</p>
+      </div>
+    </div>
+    <div class="boxes">
+      <div class="inpbox">
+        <span><i class="fa-solid fa-magnifying-glass"></i></span>
+        <input type="text" placeholder="Search Events" />
+      </div>
+      <select class="categ">
+        <option>All Categories</option>
+        <option>Music</option>
+        <option>Technology</option>
+        <option>Sports</option>
+        <option>Arts</option>
+        <option>Fashion</option>
+      </select>
+
+      <select class="date">
+        <option>All Dates</option>
+        <option>December 18</option>
+        <option>December 20</option>
+        <option>December 22</option>
+        <option>December 24</option>
+        <option>December 26</option>
+        <option>December 28</option>
+      </select>
+
+      <button class="searchbox">Search</button>
+    </div>
+    <div class="listmn">
+      <div class="list">
+        <img
+          class="bkpic"
+          src="./premium_photo-1682125773446-259ce64f9dd7.avif"
+          alt=""
+        />
+      </div>
+      <div class="bktext">
+        <p>Be a Part <br />of Something</p>
+        <h3>Great!</h3>
+      </div>
+
+      <section class="card" style="max-width: 320px">
+        <img src="./partyt.jpeg" class="card-img-top" alt="" />
+        <div class="card-body">
+          <h4 id="music" class="card-title">Music Night 2K26</h4>
+          <div class="icons">
+            <div class="time">
+              <span><i class="fa-regular fa-clock"></i></span>
+              <p>6:00 PM</p>
+            </div>
+            <div class="location">
+              <span><i class="fa-solid fa-location-dot"></i></span>
+              <p>College Auditorium</p>
+            </div>
+          </div>
+          <div>
+            <button onclick="btn()" class="view">
+              View Details <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+          </div>
+        </div>
+        <div class="dateev">
+          <p>Dec<br />18</p>
+        </div>
+      </section>
+
+      <section class="card" style="max-width: 320px">
+        <img src="./tech.jpeg" class="card-img-top" alt="" />
+        <div class="card-body">
+          <h4 class="card-title">Hackathon 2K26</h4>
+          <div class="icons">
+            <div class="time">
+              <span><i class="fa-regular fa-clock"></i></span>
+              <p>9:00 PM</p>
+            </div>
+            <div class="location">
+              <span><i class="fa-solid fa-location-dot"></i></span>
+              <p>Seminar Hall</p>
+            </div>
+          </div>
+          <div>
+            <button class="view">
+              View Details <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+          </div>
+        </div>
+        <div class="dateev">
+          <p>Dec<br />20</p>
+        </div>
+      </section>
+
+      <section class="card" style="max-width: 320px">
+        <img src="./foot.jpeg" class="card-img-top" alt="" />
+        <div class="card-body">
+          <h4 class="card-title">Sports Fest</h4>
+          <div class="icons">
+            <div class="time">
+              <span><i class="fa-regular fa-clock"></i></span>
+              <p>9:00 PM</p>
+            </div>
+            <div class="location">
+              <span><i class="fa-solid fa-location-dot"></i></span>
+              <p>College Ground</p>
+            </div>
+          </div>
+          <div>
+            <button class="view">
+              View Details <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+          </div>
+        </div>
+        <div class="dateev">
+          <p>Dec<br />22</p>
+        </div>
+      </section>
+    </div>
+    <div class="nextcard">
+      <section class="card" style="max-width: 320px">
+        <img src="./arts.avif" class="card-img-top" alt="" />
+        <div class="card-body">
+          <h4 class="card-title">Art Fest</h4>
+          <div class="icons">
+            <div class="time">
+              <span><i class="fa-regular fa-clock"></i></span>
+              <p>2:00 PM</p>
+            </div>
+            <div class="location">
+              <span><i class="fa-solid fa-location-dot"></i></span>
+              <p>Main Hall</p>
+            </div>
+          </div>
+          <div>
+            <button class="view">
+              View Details <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+          </div>
+        </div>
+        <div class="dateev">
+          <p>Dec<br />24</p>
+        </div>
+      </section>
+
+      <section class="card" style="max-width: 320px">
+        <img src="./fashion.avif" class="card-img-top" alt="" />
+        <div class="card-body">
+          <h4 class="card-title">Fashion Show</h4>
+          <div class="icons">
+            <div class="time">
+              <span><i class="fa-regular fa-clock"></i></span>
+              <p>6:00 PM</p>
+            </div>
+            <div class="location">
+              <span><i class="fa-solid fa-location-dot"></i></span>
+              <p>Auditorium</p>
+            </div>
+          </div>
+          <div>
+            <button class="view">
+              View Details <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+          </div>
+        </div>
+        <div class="dateev">
+          <p>Dec<br />26</p>
+        </div>
+      </section>
+
+      <section class="card" style="max-width: 320px">
+        <img src="./hacker.avif" class="card-img-top" alt="" />
+        <div class="card-body">
+          <h4 class="card-title">Tech Expo</h4>
+          <div class="icons">
+            <div class="time">
+              <span><i class="fa-regular fa-clock"></i></span>
+              <p>9:00 PM</p>
+            </div>
+            <div class="location">
+              <span><i class="fa-solid fa-location-dot"></i></span>
+              <p>Seminar Hall</p>
+            </div>
+          </div>
+          <div>
+            <button class="view">
+              View Details <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+          </div>
+        </div>
+        <div class="dateev">
+          <p>Dec<br />28</p>
+        </div>
+      </section>
+    </div>
+    <footer class="footer">
+      <div class="footerlogoall">
+        <span class="footerlogo"
+          ><i class="fa-solid fa-graduation-cap"></i
+        ></span>
+        <div class="footerlogoname">
+          <h3>Campus Vibe</h3>
+          <p>Discover.Practice.Celibrate</p>
+        </div>
+      </div>
+      <div class="withline">
+        <div class="line"></div>
+        <div class="QuickLinks">
+          <h4>QuickLinks</h4>
+          <a href="">Home</a>
+          <a href="">Events</a>
+          <a href="">About</a>
+          <a href="">Contact</a>
+        </div>
+      </div>
+      <div class="withline">
+        <div class="line"></div>
+        <div class="help">
+          <h4>Help</h4>
+          <a href="">Support</a>
+          <a href="">Trobleshooting</a>
+          <a href="">Contact Us</a>
+          <a href="">Status</a>
+        </div>
+      </div>
+      <div class="withline">
+        <div class="line"></div>
+        <div class="followus">
+          <h4>Follow Us</h4>
+          <div class="icons">
+            <span><i class="fa-brands fa-youtube"></i></span>
+            <span><i class="fa-brands fa-instagram"></i></span>
+            <span><i class="fa-brands fa-x-twitter"></i></span>
+          </div>
+        </div>
+      </div>
+      <div class="withline">
+        <div class="line"></div>
+        <div class="love">
+          <div>
+            <h3>TOGETHER</h3>
+            <h3>WE GROW</h3>
+          </div>
+          <span><i class="fa-regular fa-heart"></i></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./listing.js"></script>
+  </body>
+</html>
