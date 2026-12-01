@@ -132,8 +132,8 @@ body{
 }
 .bkpic{
     border-radius: 20px;
-    width: 300px;
-    height: 450px;
+    width: 280px;
+    height: 580px;
     margin-top: 20px;
     margin-left: 20px;
     
@@ -164,12 +164,16 @@ body{
 .card{
     border: 1px solid black;
     border-radius: 10px;
-    height: 250px;
+    height: 270px;
+    width: 286px;
     margin-left: 20px;
     margin-top: 20px;
+    background-color: white;
+    position: relative;
+    
 }
 .card-img-top{
-    width: 300px;
+    width: 286px;
     height: 150px;
     border-radius: 8px 8px 0px 0px;
    
@@ -177,13 +181,14 @@ body{
 .card-title{
     margin: 0%;
     margin-left: 10px;
-    margin-top: 10px;
+    margin-top: 8px;
 }
 .time{
     display: flex;
     margin-top: 10px;
     gap: 5px;
    margin-left: 10px;
+   font-size: 14px;
 }
 .time p{
     margin: 0%;
@@ -192,6 +197,7 @@ body{
     display: flex;
     gap: 5px;
     margin-top: 10px;
+    font-size: 14px;
 
 }
 .location p{
@@ -200,5 +206,154 @@ body{
 }
 .icons{
     display: flex;
+    gap: 20px;
+}
+.view{
+    display: flex;
+    margin: 0%;
+    margin-top: 20px;
+    margin-left: 70px;
     gap: 10px;
+    border: 1px solid black;
+    width: 132px;
+  padding: 5px 15px;
+   border-radius: 50px;
+   background-color: #D9B88F;
+}
+.view button{
+    margin: 0%;
+}
+.dateev{
+    position: absolute;
+    top: 30px;
+    margin: 0%;
+    margin-left: 10px;
+    margin-top: -20px;
+    color: white;
+    border: 1px solid black;
+    border-radius: 111px;
+    padding: 8px;
+    background-color: #1D1B1A;
+}
+.dateev p{
+    margin: 0%;
+    text-align: center;
+
+}
+.maincard{
+   
+}
+.nextcard{
+    display: flex;
+    margin-left: 300px;
+    margin-top: -300px;
+
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 20px;
+    background-color: #1D1B1A;
+    height: 100px;
+    padding: 10px 20px;
+}
+.footerlogoall{
+    display: flex;
+    gap: 5px;
+    
+}
+.footerlogo{
+    font-size: 40px;
+    color:#D9B88F ;
+}
+.footerlogoname{
+    margin: 0%;
+    color: white;
+}
+.footerlogoname h3{
+    margin: 0%;
+    font-size: 22px;
+}
+.footerlogoname p{
+    margin: 0%;
+    font-size: 16px;
+}
+.line{
+    background-color:#D9B88F ;
+    width: 1px;
+    height: 90px;
+    
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.QuickLinks{
+    display:flex;
+    flex-direction: column; 
+    margin-top: 2px;   
+}
+.QuickLinks h4{
+    color: white;
+    margin: 0%;
+    font-size: 18px;
+    
+}
+.QuickLinks a{
+    color: white;
+    margin: 0%;
+    text-decoration: none;
+}
+.help{
+    display:flex;
+    flex-direction: column; 
+    margin-top: 2px;   
+}
+.help h4{
+    color: white;
+    margin: 0%;
+    font-size: 18px;
+    
+}
+.help a{
+    color: white;
+    margin: 0%;
+    text-decoration: none;
+}
+.followus h4{
+    color: white;
+    margin: 0% 0px 5px 0px;
+    margin-top: 3px; 
+    font-size: 18px; 
+}
+.followus span{
+    border: 1px solid #D9B88F;
+    border-radius: 100%;
+    padding: 4px;
+    color: white;
+}
+.love{
+    align-content: center;
+    display: flex;
+    align-items: center;
+}
+.love h3{
+color: white;
+margin: 0%;
+}
+.love span{
+color: white;
+font-size: xxx-large;
+}
+.withline{
+    display: flex;
+    gap: 10px;
+    
+}
+.icons{
+    display: flex;
+    align-content: center;
+}
+.department{
+    border: none;
+    width: 360px;
 }
