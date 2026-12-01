@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Vibe Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        <span><i class="fa-solid fa-graduation-cap"></i></span>
+        <img src="SIDEBAR.jpeg">
+        <h2>Campus Vibe</h2>
+        <p>Discover • Participate • Celebrate</p>
+    </div>
+
+   <div class="menu">
+    
+    <div><span><i class="fa-regular fa-house"></i>  </span><a>Dashboard</a></div>
+    <div><span><i class="fa-regular fa-calendar-days"></i></span><a>Events</a></div>
+    <div><span><i class="fa-solid fa-users"></i></span><a>Registration</a></div>
+    <div><span><i class="fa-solid fa-user-pen"></i></span><a>Students</a></div>
+    <div><span><i class="fa-solid fa-chart-bar"></i></span><a>Categories</a></div>
+    <div><span><i class="fa-solid fa-bullhorn"></i></span><a>Announcement</a></div>
+    <div><span><i class="fa-solid fa-chart-column"></i></span><a>Analysis</a></div>
+    <div><span><i class="fa-solid fa-gear"></i></span><a>Settings</a></div>
+    <div><span><i class="fa-solid fa-arrow-right-from-bracket"></i></span><a>Logout</a></div>
+</div>
+</div>
+<div class="main">
+<div class="topbar">
+<div class="search">
+<i class="fa fa-search"></i>
+ <input type="text" id="searchInput"
+placeholder="Search Events, Students...">
+</div>
+<div class="admin">
+<i class="fa fa-bell notification"></i>
+<i class="fa fa-circle-user"></i>
+ <span>Admin</span>
+<i class="fa fa-angle-down"></i>
+</div>
+</div>
+
+<div class="banner">
+   <img src="HOME.jpeg">
+   <div class="bktext">
+    <p>Welcome to</p>
+    <h1>Campus vibe</h1>
+    <h3>Manage your College Events and Activities</h3>
+</div>
+</div>
+
+
+ <div class="cards">
+ <div class="card">
+<div class="icon"><i class="fa fa-calendar-days"></i></div>
+<div>
+<h2>25</h2>
+ <p>Total Events</p>
+ </div>
+</div>
+ <div class="card">
+ <div class="icon"><i class="fa fa-users"></i></div>
+ <div>
+ <h2>1.2k</h2>
+ <p>Registered Students</p>
+ </div>
+</div>
+
+  <div class="card">
+ <div class="icon"><i class="fa fa-trophy"></i></div>
+ <div>
+<h2>12</h2>
+ <p>Upcoming Events</p>
+ </div>
+</div>
+ <div class="card">
+<div class="icon"><i class="fa fa-star"></i></div>
+ <div>
+<h2>8</h2>
+<p>Event Categories</p>
+ </div>
+</div>
+</div>
+<div class="section-heading">
+ <h2>
+<i class="fa fa-calendar-days"></i>
+ Upcoming Events
+</h2>
+<a href=>View All <i class="fa fa-arrow-right"></i></a>
+</div>
+<div class="events-list">
+<div class="event">
+<img src="music.jpeg">
+<div class="event-details">
+<h3>Music Night 2k26</h3>
+
+<div class="event-info">
+<span><i class="fa-regular fa-clock"></i> Dec 18, 2026</span>
+ <span>•</span>
+<span>6:00 PM</span>
+ <span><i class="fa fa-location-dot"></i> College Auditorium</span>
+ </div>
+</div>
+<button class="view-btn">View</button>
+</div>
+ <div class="event">
+ <img src="lap.jpeg">
+<div class="event-details">
+<h3>Hackathon 2k26</h3>
+
+<div class="event-info">
+      <span><i class="fa-regular fa-clock"></i> Dec 20, 2026</span>
+<span>•</span>
+<span>9:00 PM</span>
+ <span><i class="fa fa-location-dot"></i> Seminar Hall</span>
+</div>
+</div>
+ <button class="view-btn">View</button>
+ </div>
+<div class="event">
+<img src="ball.jpeg">
+ <div class="event-details">
+    <h3>Sports Fest 2k26</h3>
+<div class="event-info">
+<span><i class="fa-regular fa-clock"></i> Dec 22, 2026</span>
+  <span>•</span>
+   <span>9:00 PM</span>
+ <span><i class="fa fa-location-dot"></i> College Ground</span>
+ </div>
+</div>
+<button class="view-btn">View</button>
+</div>
+</div>
+<div class="recent">
+ <h2>
+ <i class="fa fa-users"></i>
+  Recent Registrations
+ </h2>
+ <table>
+
+ <thead>
+ <tr>
+  <th>Name</th>
+ <th>Event</th>
+ <th>Date</th>
+<th>Status</th>
+</tr>
+ </thead>
+<tbody>
+<tr>
+<td><i class="fa fa-user"></i> Rahul Kumar</td>
+<td>Music Night 2k26</td>
+<td>Dec 18, 2026</td>
+<td><span class="status">Registered</span></td>
+</tr>
+ <tr>
+ <td><i class="fa fa-user"></i> Anjali</td>
+ <td>Hackathon 2k26</td>
+ <td>Dec 20, 2026</td>
+   <td><span class="status">Registered</span></td>
+<div id="eventlist">
+<input type="text" id="eventName" placeholder="Enter Event Name">
+
+<button onclick="addEvent()">Add Event</button>
+</div>
+<div>
+ </tr>
+</tbody>
+</table>
+ </div>
+ <footer class="footer">
+                <div class="footerlogoall">
+                <span class="footerlogo"><i class="fa-solid fa-graduation-cap"></i></span>
+                <div class="footerlogoname">
+            <h3>Campus Vibe</h3>
+            <p>Discover.Practice.Celibrate</p>
+        </div>
+        </div>
+        <div class="withline">
+        <div class="line"></div>
+        <div class="QuickLinks">
+            <h4>QuickLinks</h4>
+            <a href="">Home</a>
+            <a href="">Events</a>
+            <a href="">About</a>
+            <a href="">Contact</a>
+        </div>
+        </div>
+        <div class="withline">
+        <div class="line"></div>
+        <div class="help">
+            <h4>Help</h4>
+            <a href="">Support</a>
+            <a href="">Trobleshooting</a>
+            <a href="">Contact Us</a>
+            <a href="">Status</a>
+        </div>
+        </div>
+        <div class="withline">
+        <div class="line"></div>
+        <div class="followus">
+            <h4>Follow Us</h4>
+            <div class="icons">
+            <span><i class="fa-brands fa-youtube"></i></span>
+            <span><i class="fa-brands fa-instagram"></i></span>
+            <span><i class="fa-brands fa-x-twitter"></i></span>
+            </div>
+        </div>
+        </div>
+        <div class="withline">
+        <div class="line"></div>
+        <div class="love">
+            <div>
+            <h3>TOGETHER</h3>
+            <h3>WE GROW</h3>
+            </div>
+            <span><i class="fa-regular fa-heart"></i></span>
+        </div>
+        </div>
+        </footer>
+</div>
+
+
+<script src="dashboard.js"></script>
+</body>
+</html>
