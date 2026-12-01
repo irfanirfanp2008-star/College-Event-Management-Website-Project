@@ -1,272 +1,266 @@
-body{
-    margin: 0%;
-    background-color:#F5EBDD;
+body {
+  margin: 0%;
+  background-color: #f5ebdd;
 }
-.navbar{
-    padding: 0px 20px;
-    display: flex;
-    height: 65px;
-    border-bottom: 1px solid #D9B88F;
-    justify-content: space-between;
-    align-content: center;
-    align-items: center; 
-    background-color:#1D1B1A ;
+.navbar {
+  padding: 0px 20px;
+  display: flex;
+  height: 65px;
+  border-bottom: 1px solid #d9b88f;
+  justify-content: space-between;
+  align-content: center;
+  align-items: center;
+  background-color: #1d1b1a;
 }
-.logoall{
-    display: flex;
-    gap: 5px;
+.logoall {
+  display: flex;
+  gap: 5px;
 }
-.logo{
-    font-size: 35px;
-    color:#D9B88F ;
+.logo {
+  font-size: 35px;
+  color: #d9b88f;
 }
-.logoname{
-    margin: 0%;
-    color: white;
+.logoname {
+  margin: 0%;
+  color: white;
 }
-.logoname h3{
-    margin: 0%;
+.logoname h3 {
+  margin: 0%;
 }
-.logoname p{
-    margin: 0%;
+.logoname p {
+  margin: 0%;
 }
-.navigation{
-    display: flex;
-    justify-content: space-between;
-    gap: 30px;
-    padding-left: 10px;
-    padding-right: 10px;
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  padding-left: 10px;
+  padding-right: 10px;
 }
-.navigation a{
-    color: white;
-    cursor: pointer;
-    text-decoration: none;
+.navigation a {
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
 }
-.srchandlog{
-    display: flex;
-    gap: 10px;
-    align-items: center;
+.srchandlog {
+  display: flex;
+  gap: 10px;
+  align-items: center;
 }
-.search{
-    font-size: 12px;
-    padding: 4px;
-    color: white;
-    border-radius: 100px;
-    border:1px solid #D9B88F;
-    cursor: pointer;
-    
+.search {
+  font-size: 12px;
+  padding: 4px;
+  color: white;
+  border-radius: 100px;
+  border: 1px solid #d9b88f;
+  cursor: pointer;
 }
-.loginbtn{
-    color:#1D1B1A;
-    background-color: #D9B88F;
-    padding: 3px 10px;
-    border-radius: 50px;
-    cursor: pointer;
+.loginbtn {
+  color: #1d1b1a;
+  background-color: #d9b88f;
+  padding: 3px 10px;
+  border-radius: 50px;
+  cursor: pointer;
 }
-.herosection{
-    max-width: 100%;
-    max-height: 300px;
-    position: relative;
-    margin-bottom: 50px;
+.herosection {
+  max-width: 100%;
+  max-height: 300px;
+  position: relative;
+  margin-bottom: 50px;
 }
-.imghero{
- width: 100%;
- height: 280px;
- object-fit: cover;
- object-position: 0px ;
- border-radius: 0px 0px 10px 10px;
- 
+.imghero {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  object-position: 0px;
+  border-radius: 0px 0px 10px 10px;
 }
-.herocontent{
-    position: absolute;
-    top: 70px;
-    left: 40px;
+.herocontent {
+  position: absolute;
+  top: 70px;
+  left: 40px;
 }
-.herocontent h2{
-margin: 0%;
-color: white;
-font-size: 50px;
+.herocontent h2 {
+  margin: 0%;
+  color: white;
+  font-size: 50px;
 }
-.herocontent p{
-margin: 0%;
-color: white;
-font-size: 20px;
+.herocontent p {
+  margin: 0%;
+  color: white;
+  font-size: 20px;
 }
-.herocontent span{
-color: white;
-font-size: 18px;
+.herocontent span {
+  color: white;
+  font-size: 18px;
 }
-.herodateandtime{
-margin-top: 10px;
-display: flex;
-text-align: center;
-align-items: center;
-gap: 2px;
+.herodateandtime {
+  margin-top: 10px;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  gap: 2px;
 }
-.location{
-    margin-top: 1px;
-    color: white;
+.location {
+  margin-top: 1px;
+  color: white;
 }
-.inputcontent{
-    margin: 0%;
-    font-size: 18px;
-    margin: 2px;
+.inputcontent {
+  margin: 0%;
+  font-size: 18px;
+  margin: 2px;
 }
-.registration{
-    display: flex;
-    justify-content: center;
-    gap: 80px;
-    align-items: center;
-    padding: 0px 100px;
+.registration {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  align-items: center;
+  padding: 0px 100px;
 }
-.registration h2{
-    font-size: 40px;
-    margin: 0%;
+.registration h2 {
+  font-size: 40px;
+  margin: 0%;
 }
-.registration p{
-    font-size: 19px;
-    margin: 0px 0px 20px 0px;
+.registration p {
+  font-size: 19px;
+  margin: 0px 0px 20px 0px;
 }
-.regimg img{
-    width: 350px;
-    border-radius: 15px;
+.regimg img {
+  width: 350px;
+  border-radius: 15px;
 }
-.allinput{
-    align-items: center;
-    align-content: center;
-    border: 1px solid black;
-    border-radius: 10px;
-    padding: 10px;
-    background-color: white;
-    width: 400px;
-    margin-bottom: 10px;
+.allinput {
+  align-items: center;
+  align-content: center;
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: white;
+  width: 400px;
+  margin-bottom: 10px;
 }
-.allinput span{
-    margin: 0%;
+.allinput span {
+  margin: 0%;
 }
-.allinput input{
-border:0 ;
-outline: none;
-width: 360px;
-align-content: center;
-align-items: center;
+.allinput input {
+  border: 0;
+  outline: none;
+  width: 360px;
+  align-content: center;
+  align-items: center;
 }
-.registerbtn{
-    margin-top: 5px;
-    border: 0cap;
-    font-size: 15px;
-    background-color: #D9B88F;
-    align-content: center;
-    width: 421px;
-    border-radius: 10px;
-    padding: 5px 5px;
-    height: 40px;
+.registerbtn {
+  margin-top: 5px;
+  border: 0cap;
+  font-size: 15px;
+  background-color: #d9b88f;
+  align-content: center;
+  width: 421px;
+  border-radius: 10px;
+  padding: 5px 5px;
+  height: 40px;
 }
-.footer{
-    display: flex;
-    justify-content: center;
-    gap: 150px;
-    margin-top: 50px;
-    background-color: #1D1B1A;
-    height: 100px;
-    padding: 10px 20px;
+.footer {
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+  margin-top: 50px;
+  background-color: #1d1b1a;
+  height: 100px;
+  padding: 10px 20px;
 }
-.footerlogoall{
-    display: flex;
-    gap: 5px;
-    
+.footerlogoall {
+  display: flex;
+  gap: 5px;
 }
-.footerlogo{
-    font-size: 40px;
-    color:#D9B88F ;
+.footerlogo {
+  font-size: 40px;
+  color: #d9b88f;
 }
-.footerlogoname{
-    margin: 0%;
-    color: white;
+.footerlogoname {
+  margin: 0%;
+  color: white;
 }
-.footerlogoname h3{
-    margin: 0%;
-    font-size: 22px;
+.footerlogoname h3 {
+  margin: 0%;
+  font-size: 22px;
 }
-.footerlogoname p{
-    margin: 0%;
-    font-size: 16px;
+.footerlogoname p {
+  margin: 0%;
+  font-size: 16px;
 }
-.line{
-    background-color:#D9B88F ;
-    width: 1px;
-    height: 90px;
-    margin-left: 20px;
-    margin-top: 5px;
-    margin-bottom: 5px;
+.line {
+  background-color: #d9b88f;
+  width: 1px;
+  height: 90px;
+  margin-left: 20px;
+  margin-top: 5px;
+  margin-bottom: 5px;
 }
-.QuickLinks{
-    display:flex;
-    flex-direction: column; 
-    margin-top: 2px;   
+.QuickLinks {
+  display: flex;
+  flex-direction: column;
+  margin-top: 2px;
 }
-.QuickLinks h4{
-    color: white;
-    margin: 0%;
-    font-size: 18px;
-    
+.QuickLinks h4 {
+  color: white;
+  margin: 0%;
+  font-size: 18px;
 }
-.QuickLinks a{
-    color: white;
-    margin: 0%;
-    text-decoration: none;
+.QuickLinks a {
+  color: white;
+  margin: 0%;
+  text-decoration: none;
 }
-.help{
-    display:flex;
-    flex-direction: column; 
-    margin-top: 2px;   
+.help {
+  display: flex;
+  flex-direction: column;
+  margin-top: 2px;
 }
-.help h4{
-    color: white;
-    margin: 0%;
-    font-size: 18px;
-    
+.help h4 {
+  color: white;
+  margin: 0%;
+  font-size: 18px;
 }
-.help a{
-    color: white;
-    margin: 0%;
-    text-decoration: none;
+.help a {
+  color: white;
+  margin: 0%;
+  text-decoration: none;
 }
-.followus h4{
-    color: white;
-    margin: 0% 0px 5px 0px;
-    margin-top: 3px; 
-    font-size: 18px; 
+.followus h4 {
+  color: white;
+  margin: 0% 0px 5px 0px;
+  margin-top: 3px;
+  font-size: 18px;
 }
-.followus span{
-    border: 1px solid #D9B88F;
-    border-radius: 100%;
-    padding: 4px;
-    color: white;
+.followus span {
+  border: 1px solid #d9b88f;
+  border-radius: 100%;
+  padding: 4px;
+  color: white;
 }
-.love{
-    align-content: center;
-    display: flex;
-    align-items: center;
+.love {
+  align-content: center;
+  display: flex;
+  align-items: center;
 }
-.love h3{
-color: white;
-margin: 0%;
+.love h3 {
+  color: white;
+  margin: 0%;
 }
-.love span{
-color: white;
-font-size: xxx-large;
+.love span {
+  color: white;
+  font-size: xxx-large;
 }
-.withline{
-    display: flex;
-    gap: 10px;
+.withline {
+  display: flex;
+  gap: 10px;
 }
-.icons{
-    display: flex;
-    align-content: center;
+.icons {
+  display: flex;
+  align-content: center;
 }
-.department{
-    border: none;
-    width: 360px;
+.department {
+  border: none;
+  width: 360px;
 }
- 

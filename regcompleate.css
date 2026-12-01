@@ -1,4 +1,22 @@
-.box{
+.box1{
     background-color: antiquewhite;
     border-radius: 25px;
+    padding: 20px;
+    width: 850px;
+    margin-top: 200px;
+    margin-left: 300px;
+    border: 0.5px solid #dbb07d;
 }
+.box1 h1{
+    text-align: center;
+}
+.box{
+    display: flex;
+    justify-content: space-around;
+    gap: 350px;
+}
+.line{
+    border: 10px solid #D9B88F;
+    border-radius: 10px;
+}
+ 

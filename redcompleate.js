@@ -1,8 +1,27 @@
+
 let displayname = document.getElementById("displayname");
 if (displayname) {
-  displayname.textContent += localStorage.getItem("username");
+    displayname.textContent = "Name : " + localStorage.getItem("username");
 }
+
 let displayphone = document.getElementById("displayphone");
 if (displayphone) {
-  displayphone.textContent += localStorage.getItem("userPhone") || "";
+    displayphone.textContent = "Phone : " + localStorage.getItem("userPhone");
 }
+
+let displayemail = document.getElementById("displayemail");
+if (displayemail) {
+    displayemail.textContent = "Email : " + localStorage.getItem("useremail");
+}
+
+let displayroll = document.getElementById("displayroll");
+if (displayroll) {
+    displayroll.textContent = "Roll : " + localStorage.getItem("userroll");
+}
+
+let displaydipartment = document.getElementById("displaydipartment");
+if (displaydipartment) {
+    displaydipartment.textContent = "Department : " + localStorage.getItem("userdepart");
+}
+
+
