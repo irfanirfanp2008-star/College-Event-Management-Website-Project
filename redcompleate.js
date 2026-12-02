@@ -1,4 +1,5 @@
 
+
 let displayname = document.getElementById("displayname");
 if (displayname) {
     displayname.textContent = "Name : " + localStorage.getItem("username");
@@ -23,5 +24,16 @@ let displaydipartment = document.getElementById("displaydipartment");
 if (displaydipartment) {
     displaydipartment.textContent = "Department : " + localStorage.getItem("userdepart");
 }
+const bookedEvent = localStorage.getItem("eventName");
+const eventImg = localStorage.getItem("eventImg");
+
+if (bookedEvent) {
+  document.getElementById("displayevent").innerText = "Booked for : " + bookedEvent;
+}
+
+if (eventImg) {
+  document.getElementById("displayimg").src = eventImg;
+}
+
 
 
