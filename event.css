@@ -101,6 +101,10 @@ body {
   align-items: center;
   gap: 2px;
 }
+.locationdiv{
+display: flex;
+align-content: center;
+}
 .location {
   margin-top: 1px;
   color: white;

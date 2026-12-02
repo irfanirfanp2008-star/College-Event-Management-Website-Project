@@ -12,6 +12,21 @@ const bookedEvent = localStorage.getItem("eventName");
 if (bookedEvent) {
   document.getElementById("displayevent").innerText = bookedEvent+"2k26";
 }
+let eventTime = localStorage.getItem("eventTime");
+let eventDate = localStorage.getItem("eventDate");
+let eventLocation = localStorage.getItem("eventLocation");
+
+if (eventTime) {
+    document.getElementById("time").innerText = eventTime;
+}
+if (eventDate) {
+    document.getElementById("date").innerText = eventDate;
+}
+if (eventLocation) {
+    document.getElementById("location").innerHTML = eventLocation
+}
+
+
 
 function btn() {
 
