@@ -1,3 +1,14 @@
+const eventImages = {
+  "Coding": "./assests/hacker.avif",
+  "Robotics Workshop": "https://example.com",
+  "Music": "./assests/image_cd02d3a6.jpg"
+};
+
+let regEventImg = document.getElementById("regEventImg");
+
+if (regEventImg) {
+    regEventImg.src = localStorage.getItem("eventImg");
+}
 
 function btn() {
 
