@@ -8,7 +8,7 @@
 const eventImages = {
     "Coding": "./assests/image_14415c0c.jpg",
     "Tech Expo": "./assests/image_329fed9d.jpg",
-    "Music": "./assests/image_cd02d3a6.jpg",
+    "Music Night": "./assests/image_cd02d3a6.jpg",
     "Art Fest":"./assests/image_f9546294.jpg",
     "Sports Fest":"./assests/image.png",
     "Fashion Show":"./assests/image_f9546294.jpg"
@@ -17,7 +17,7 @@ const eventImages = {
 let eventtopImages ={
     "Coding": "./assests/tech.jpeg",
     "Tech Expo": "./assests/hacker.avif",
-    "Music": "./assests/music.jpeg",
+    "Music Night": "./assests/music.jpeg",
     "Art Fest":"./assests/arts.avif",
     "Sports Fest":"./assests/ball.jpeg",
     "Fashion Show":"./assests/fashion.avif"

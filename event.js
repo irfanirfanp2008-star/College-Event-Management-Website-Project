@@ -1,13 +1,16 @@
-const eventImages = {
-  "Coding": "./assests/hacker.avif",
-  "Robotics Workshop": "https://example.com",
-  "Music": "./assests/image_cd02d3a6.jpg"
-};
-
+let dimg =document.getElementById("topimg")
+if (dimg) {
+    dimg.src = localStorage.getItem("eventtopImg");
+}
 let regEventImg = document.getElementById("regEventImg");
 
 if (regEventImg) {
     regEventImg.src = localStorage.getItem("eventImg");
+}
+const bookedEvent = localStorage.getItem("eventName");
+
+if (bookedEvent) {
+  document.getElementById("displayevent").innerText = bookedEvent+"2k26";
 }
 
 function btn() {
@@ -17,7 +20,6 @@ function btn() {
     let roll = document.getElementById("roll").value;
     let depart = document.getElementById("department").value;
     let phone = document.getElementById("phone").value;
-    let img = document.getElementById("")
     if (name===""){
       alert("Enter your name!")
       return
