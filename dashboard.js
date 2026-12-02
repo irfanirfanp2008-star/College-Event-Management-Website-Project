@@ -21,7 +21,7 @@ function displayEvents() {
         `;
     }
 
-    document.getElementById("eventList").innerHTML = output;
+    document.getElementById("eventlist").innerHTML = output;
 }
 
 
